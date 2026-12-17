@@ -1,26 +1,26 @@
 {
-  "fetched_at": "2026-12-16T10:06:13.502277",
+  "fetched_at": "2026-12-17T03:04:03.658807",
   "results": {
     "ES": {
-      "daily": 64,
+      "daily": 63,
       "weekly": 58,
       "last_daily": "2026-12-16 00:00:00",
       "last_weekly": "2026-12-14 00:00:00"
     },
     "NQ": {
-      "daily": 64,
+      "daily": 63,
       "weekly": 58,
       "last_daily": "2026-12-16 00:00:00",
       "last_weekly": "2026-12-14 00:00:00"
     },
     "YM": {
-      "daily": 64,
+      "daily": 63,
       "weekly": 58,
       "last_daily": "2026-12-16 00:00:00",
       "last_weekly": "2026-12-14 00:00:00"
     },
     "RTY": {
-      "daily": 64,
+      "daily": 63,
       "weekly": 58,
       "last_daily": "2026-12-16 00:00:00",
       "last_weekly": "2026-12-14 00:00:00"
@@ -56,45 +56,45 @@
       "last_weekly": "2026-12-14 00:00:00"
     },
     "GC": {
-      "daily": 64,
+      "daily": 63,
       "weekly": 58,
       "last_daily": "2026-12-16 00:00:00",
       "last_weekly": "2026-12-14 00:00:00"
     },
     "SI": {
-      "daily": 64,
+      "daily": 63,
       "weekly": 58,
       "last_daily": "2026-12-16 00:00:00",
       "last_weekly": "2026-12-14 00:00:00"
     },
     "CL": {
-      "daily": 64,
+      "daily": 63,
       "weekly": 58,
       "last_daily": "2026-12-16 00:00:00",
       "last_weekly": "2026-12-14 00:00:00"
     },
     "NG": {
-      "daily": 64,
+      "daily": 63,
       "weekly": 58,
       "last_daily": "2026-12-16 00:00:00",
       "last_weekly": "2026-12-14 00:00:00"
     },
     "BTC": {
-      "daily": 91,
+      "daily": 90,
       "weekly": 58,
-      "last_daily": "2026-12-16 00:00:00",
+      "last_daily": "2026-12-17 00:00:00",
       "last_weekly": "2026-12-14 00:00:00"
     },
     "ETH": {
-      "daily": 91,
+      "daily": 90,
       "weekly": 58,
-      "last_daily": "2026-12-16 00:00:00",
+      "last_daily": "2026-12-17 00:00:00",
       "last_weekly": "2026-12-14 00:00:00"
     },
     "USDTWD": {
       "daily": 65,
       "weekly": 58,
-      "last_daily": "2026-12-16 00:00:00",
+      "last_daily": "2026-12-17 00:00:00",
       "last_weekly": "2026-12-14 00:00:00"
     }
   }
