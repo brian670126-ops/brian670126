@@ -1,32 +1,32 @@
 {
-  "fetched_at": "2026-12-31T03:28:13.926558",
+  "fetched_at": "2027-01-01T03:34:20.238619",
   "results": {
     "ES": {
       "daily": 62,
       "weekly": 58,
-      "last_daily": "2026-12-30 00:00:00",
+      "last_daily": "2026-12-31 00:00:00",
       "last_weekly": "2026-12-28 00:00:00"
     },
     "NQ": {
       "daily": 62,
       "weekly": 58,
-      "last_daily": "2026-12-30 00:00:00",
+      "last_daily": "2026-12-31 00:00:00",
       "last_weekly": "2026-12-28 00:00:00"
     },
     "YM": {
       "daily": 62,
       "weekly": 58,
-      "last_daily": "2026-12-30 00:00:00",
+      "last_daily": "2026-12-31 00:00:00",
       "last_weekly": "2026-12-28 00:00:00"
     },
     "RTY": {
       "daily": 62,
       "weekly": 58,
-      "last_daily": "2026-12-30 00:00:00",
+      "last_daily": "2026-12-31 00:00:00",
       "last_weekly": "2026-12-28 00:00:00"
     },
     "N225": {
-      "daily": 61,
+      "daily": 60,
       "weekly": 58,
       "last_daily": "2026-12-30 00:00:00",
       "last_weekly": "2026-12-28 00:00:00"
@@ -34,17 +34,17 @@
     "HSI": {
       "daily": 62,
       "weekly": 58,
-      "last_daily": "2026-12-30 00:00:00",
+      "last_daily": "2026-12-31 00:00:00",
       "last_weekly": "2026-12-28 00:00:00"
     },
     "SSE": {
-      "daily": 60,
+      "daily": 61,
       "weekly": 57,
-      "last_daily": "2026-12-30 00:00:00",
+      "last_daily": "2026-12-31 00:00:00",
       "last_weekly": "2026-12-28 00:00:00"
     },
     "DAX": {
-      "daily": 62,
+      "daily": 61,
       "weekly": 58,
       "last_daily": "2026-12-30 00:00:00",
       "last_weekly": "2026-12-28 00:00:00"
@@ -52,47 +52,47 @@
     "FTSE": {
       "daily": 62,
       "weekly": 58,
-      "last_daily": "2026-12-30 00:00:00",
+      "last_daily": "2026-12-31 00:00:00",
       "last_weekly": "2026-12-28 00:00:00"
     },
     "GC": {
       "daily": 62,
       "weekly": 58,
-      "last_daily": "2026-12-30 00:00:00",
+      "last_daily": "2026-12-31 00:00:00",
       "last_weekly": "2026-12-28 00:00:00"
     },
     "SI": {
       "daily": 62,
       "weekly": 58,
-      "last_daily": "2026-12-30 00:00:00",
+      "last_daily": "2026-12-31 00:00:00",
       "last_weekly": "2026-12-28 00:00:00"
     },
     "CL": {
       "daily": 62,
       "weekly": 58,
-      "last_daily": "2026-12-30 00:00:00",
+      "last_daily": "2026-12-31 00:00:00",
       "last_weekly": "2026-12-28 00:00:00"
     },
     "NG": {
       "daily": 62,
       "weekly": 58,
-      "last_daily": "2026-12-30 00:00:00",
+      "last_daily": "2026-12-31 00:00:00",
       "last_weekly": "2026-12-28 00:00:00"
     },
     "BTC": {
       "daily": 90,
       "weekly": 58,
-      "last_daily": "2026-12-31 00:00:00",
+      "last_daily": "2027-01-01 00:00:00",
       "last_weekly": "2026-12-28 00:00:00"
     },
     "ETH": {
       "daily": 90,
       "weekly": 58,
-      "last_daily": "2026-12-31 00:00:00",
+      "last_daily": "2027-01-01 00:00:00",
       "last_weekly": "2026-12-28 00:00:00"
     },
     "USDTWD": {
-      "daily": 64,
+      "daily": 63,
       "weekly": 58,
       "last_daily": "2026-12-31 00:00:00",
       "last_weekly": "2026-12-28 00:00:00"
